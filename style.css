@@ -1,0 +1,131 @@
+
+/* :root {
+  --background-color :black;
+  --text-color : white;
+  --background-image : url(minecraft-fond.jpg);
+}*/
+
+:root{
+    --background-image: url(mood-board.jpg);
+    --background-color :black;
+    --text-color : white;
+    --background: linear-gradient(to right, #032f52, #004af1, #000043, #e900a2,#fd68fe);
+}
+
+.topnav {
+    color: var(--text-color);
+  background-color: var(--background-color);
+  background: var(--background);
+  /*background-image: var(--background-image);*/  
+  overflow: hidden;
+  width: 100%;
+  display: flex;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* parametre du menu déroulant */
+.topnav a {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  float: left;
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+ /*Change la couleur lorsque la souris est sur le menu déroulant*/
+.topnav a:hover {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  background-color: #ddd;
+  color: black;
+} 
+
+
+.topnav input[type=text] {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  float: right;
+  padding: 6px;
+  border: none;
+  margin-top: 8px;
+  margin-right: 16px;
+  font-size: 17px;
+}
+
+.CV{
+    width: calc(100%/4);
+    align-items: center;
+}
+
+.Code{
+    width: calc(100%/4);
+}
+
+
+.Game-prog{
+        width: calc(100%/4);
+}
+
+.troisD{
+        width: calc(100%/4);
+}
+body{
+  background-image: var(--background-image);
+  background-repeat: no-repeat; background-size: 100%;
+}
+
+.image_cv{
+  margin-left: 550px;
+  margin-top: 10px;
+  display: center;
+  width: 34%;
+  height: 34%;
+}
+.video_site{
+  margin-top: 100px;
+  margin-left: 290px;
+  width: 1120px;
+  height: 630px;
+}
+
+.video_prog{
+    margin-top: 10px;
+  margin-left: 250px;
+  width: 1120px;
+  height: 630px;
+}
+model-viewer {
+  display: flex;
+  width: 300px;
+  height: 300px;
+  background-color: var(--background-color);
+  border: 2px solid var(--background-line-color);
+  border-radius: 20%;
+  transition: 0.5s;
+}
+
+.model-coffre{
+  align-content: center;
+  display: flex;
+  margin-top: 300px;
+  margin-left: 200px;
+}
+
+.model-autre{
+  align-content: center;
+  display: flex;
+  margin-top: -300px;
+  margin-left: 800px;
+}
+
+.model-autre1{
+  align-content: center;
+  display: flex;
+  margin-top: -300px;
+  margin-left: 1400px;
+}
+

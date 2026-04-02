@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<header>
+        <button class="darkMode" class="menuItem">Mode sombre</button>
+            <div class="topnav">
+                <div class="CV">
+                    <a href="CV.html">CV</a>
+                </div>
+                <div class="Code">
+                   <a href="index.html">Code</a>   
+                </div>
+                <div class="Game-prog">
+                    <a class="active" href="Game-prog.html">Game-prog</a>
+                </div>
+                 <div class="troisD">
+                    <a href="3D.html">3D</a>
+                </div>
+</header>
+<body>
+    <title>
+        Mon Portfolio
+    </title>
+
+
+
+                                        <div class="model-coffre">
+            <model-viewer src="coffre.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="revenant_reign_viego.glb" shadow-intensity="1"></model-viewer>
+            </div>
+
+                                        <div class="model-autre">
+            <model-viewer src="parquet.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="revenant_reign_viego.glb" shadow-intensity="1"></model-viewer>
+            </div>
+
+                                                    <div class="model-autre1">
+            <model-viewer src="epee.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="revenant_reign_viego.glb" shadow-intensity="1"></model-viewer>
+            </div>
+        </main>
+
+        <footer>
+            <div class="ABCDE">
+            </div>
+            
+        </footer>
+        <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    </body>
+    <footer>
+
+    </footer>
+
+    <script src="script.js">
+
+    </script>
+</html>
